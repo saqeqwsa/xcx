@@ -1,0 +1,110 @@
+<!-- 首页 -->
+<view class="container">
+  <!-- 欢迎区域 -->
+  <view class="welcome-section">
+    <text class="welcome-title">早上好，{{userName}}！</text>
+    <text class="welcome-subtitle">今天也要坚持完成计划哦 💪</text>
+  </view>
+
+  <!-- 今日进度卡片 -->
+  <view class="progress-card">
+    <view class="progress-header">
+      <text class="progress-title">今日进度</text>
+      <view class="progress-circle">
+        <t-progress 
+          percentage="{{todayProgress}}" 
+          stroke-width="8"
+          color="#ffffff"
+          track-color="rgba(255,255,255,0.3)"
+          class="progress-ring"
+        />
+        <view class="progress-text">{{todayProgress}}%</view>
+      </view>
+    </view>
+    <view class="progress-stats">
+      <text class="progress-stat">已完成: {{completedTasks}}/{{totalTasks}}</text>
+      <text class="progress-stat">剩余: {{remainingTasks}}个任务</text>
+    </view>
+  </view>
+
+  <!-- 进行中的计划 -->
+  <view class="section">
+    <text class="section-title">进行中的计划</text>
+    <view class="plan-list">
+      <view class="plan-item" wx:for="{{activePlans}}" wx:key="id">
+        <t-cell 
+          title="{{item.name}}" 
+          description="第{{item.currentDay}}天 / {{item.totalDays}}天"
+          hover
+          bind:click="onPlanClick"
+          data-plan="{{item}}"
+        >
+          <view slot="right-icon">
+            <t-tag 
+              theme="{{item.status === '进行中' ? 'primary' : 'success'}}" 
+              variant="light"
+              size="small"
+            >
+              {{item.status}}
+            </t-tag>
+          </view>
+        </t-cell>
+        <view class="plan-progress">
+          <t-progress 
+            percentage="{{item.progress}}" 
+            stroke-width="4"
+            color="{{item.status === '进行中' ? '#0052d9' : '#00a870'}}"
+            track-color="#f3f3f3"
+          />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 快速操作 -->
+  <view class="section">
+    <text class="section-title">快速操作</text>
+    <view class="quick-actions">
+      <t-button 
+        theme="primary" 
+        variant="outline" 
+        size="large"
+        icon="add"
+        bind:click="onCreatePlan"
+        class="action-btn"
+      >
+        新建计划
+      </t-button>
+      <t-button 
+        theme="success" 
+        variant="outline" 
+        size="large"
+        icon="list"
+        bind:click="onViewTasks"
+        class="action-btn"
+      >
+        查看任务
+      </t-button>
+    </view>
+  </view>
+
+  <!-- 最近奖励 -->
+  <view class="section">
+    <text class="section-title">最近奖励</text>
+    <view class="reward-item">
+      <t-cell 
+        title="{{recentReward.title}}" 
+        description="{{recentReward.description}}"
+        hover
+        bind:click="onRewardClick"
+      >
+        <view slot="left-icon">
+          <t-icon name="gift" size="24" color="#ffa500" />
+        </view>
+        <view slot="right-icon">
+          <text class="reward-time">{{recentReward.time}}</text>
+        </view>
+      </t-cell>
+    </view>
+  </view>
+</view>

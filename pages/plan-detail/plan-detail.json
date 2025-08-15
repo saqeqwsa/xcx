@@ -1,0 +1,12 @@
+{
+  "usingComponents": {
+    "t-progress": "tdesign-miniprogram/progress/progress",
+    "t-cell": "tdesign-miniprogram/cell/cell",
+    "t-tag": "tdesign-miniprogram/tag/tag",
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-icon": "tdesign-miniprogram/icon/icon"
+  },
+  "navigationBarTitleText": "计划详情",
+  "navigationStyle": "custom",
+  "backgroundColor": "#f6f6f6"
+}

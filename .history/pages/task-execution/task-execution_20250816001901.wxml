@@ -1,0 +1,129 @@
+<!-- 任务执行页 -->
+<view class="container">
+  <!-- 任务头部 -->
+  <view class="task-header">
+    <view class="header-content">
+      <view class="header-top">
+        <t-button 
+          theme="light" 
+          variant="text" 
+          icon="arrow-left" 
+          size="large"
+          bind:click="onBack"
+          class="back-btn"
+        />
+        <text class="header-title">任务执行</text>
+        <view class="placeholder"></view>
+      </view>
+      
+      <view class="current-task">
+        <t-text variant="h1" class="task-title">{{currentTask.title}}</t-text>
+        <t-text variant="body2" class="task-time">{{currentTask.time}}</t-text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 主内容区域 -->
+  <view class="content">
+    <!-- 任务进度 -->
+    <view class="section">
+      <view class="progress-card">
+        <view class="progress-info">
+          <t-text variant="h3" class="progress-title">任务进度</t-text>
+          <t-text variant="h1" class="progress-percentage">{{taskProgress}}%</t-text>
+        </view>
+        <t-progress 
+          percentage="{{taskProgress}}" 
+          stroke-width="12"
+          color="#667eea"
+          track-color="#f0f0f0"
+          class="progress-bar"
+        />
+        <view class="progress-stats">
+          <t-text variant="body2">已用时: {{elapsedTime}}</t-text>
+          <t-text variant="body2">剩余时间: {{remainingTime}}</t-text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 任务详情 -->
+    <view class="section">
+      <t-text variant="h3" class="section-title">任务详情</t-text>
+      <view class="task-details">
+        <view class="detail-item" wx:for="{{taskDetails}}" wx:key="label">
+          <t-icon name="{{item.icon}}" size="32" color="#667eea" />
+          <view class="detail-content">
+            <t-text variant="body1" class="detail-label">{{item.label}}</t-text>
+            <t-text variant="body2" class="detail-value">{{item.value}}</t-text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="section">
+      <view class="action-buttons">
+        <t-button 
+          theme="light" 
+          variant="outline" 
+          size="large"
+          icon="pause"
+          bind:click="onPauseTask"
+          class="action-btn"
+          wx:if="{{!isPaused}}"
+        >
+          暂停
+        </t-button>
+        <t-button 
+          theme="primary" 
+          variant="outline" 
+          size="large"
+          icon="play"
+          bind:click="onResumeTask"
+          class="action-btn"
+          wx:if="{{isPaused}}"
+        >
+          继续
+        </t-button>
+        <t-button 
+          theme="success" 
+          size="large"
+          icon="check"
+          bind:click="onCompleteTask"
+          class="action-btn"
+        >
+          完成任务
+        </t-button>
+      </view>
+    </view>
+
+    <!-- 激励语 -->
+    <view class="section">
+      <view class="motivation-card">
+        <t-icon name="star" size="48" color="#ffa500" />
+        <t-text variant="h3" class="motivation-text">{{motivationText}}</t-text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="bottom-actions" wx:if="{{showBottomActions}}">
+    <t-button 
+      theme="light" 
+      variant="outline" 
+      size="large"
+      bind:click="onSkipTask"
+      class="action-btn"
+    >
+      跳过任务
+    </t-button>
+    <t-button 
+      theme="warning" 
+      size="large"
+      bind:click="onGiveUpTask"
+      class="action-btn"
+    >
+      放弃任务
+    </t-button>
+  </view>
+</view>

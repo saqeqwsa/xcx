@@ -1,0 +1,254 @@
+/**app.wxss**/
+/* 全局样式 */
+page {
+  background-color: #f9fafb;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* 通用容器样式 */
+.container {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+/* 通用文本样式 */
+text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 通用卡片样式 */
+.card {
+  background: white;
+  border-radius: 32rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+  overflow: hidden;
+}
+
+/* 通用按钮样式 */
+.btn {
+  border-radius: 32rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn:active {
+  transform: translateY(-2rpx);
+}
+
+/* 通用间距 */
+.section {
+  margin: 0 24rpx 48rpx;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 32rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 通用颜色变量 */
+:root {
+  --primary-color: #667eea;
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --success-color: #00a870;
+  --warning-color: #fbbf24;
+  --error-color: #e54545;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+  --bg-primary: #f9fafb;
+  --bg-secondary: #ffffff;
+  --border-color: #f3f4f6;
+}
+
+/* 通用动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20rpx);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* 通用阴影 */
+.shadow-sm {
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.shadow-md {
+  box-shadow: 0 8rpx 25rpx rgba(0, 0, 0, 0.1);
+}
+
+.shadow-lg {
+  box-shadow: 0 16rpx 50rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 通用圆角 */
+.rounded-sm {
+  border-radius: 16rpx;
+}
+
+.rounded-md {
+  border-radius: 24rpx;
+}
+
+.rounded-lg {
+  border-radius: 32rpx;
+}
+
+.rounded-xl {
+  border-radius: 48rpx;
+}
+
+/* 通用间距 */
+.p-4 {
+  padding: 32rpx;
+}
+
+.p-6 {
+  padding: 48rpx;
+}
+
+.m-4 {
+  margin: 32rpx;
+}
+
+.m-6 {
+  margin: 48rpx;
+}
+
+.mb-4 {
+  margin-bottom: 32rpx;
+}
+
+.mb-6 {
+  margin-bottom: 48rpx;
+}
+
+/* 通用字体大小 */
+.text-sm {
+  font-size: 24rpx;
+}
+
+.text-base {
+  font-size: 28rpx;
+}
+
+.text-lg {
+  font-size: 32rpx;
+}
+
+.text-xl {
+  font-size: 36rpx;
+}
+
+.text-2xl {
+  font-size: 40rpx;
+}
+
+.text-3xl {
+  font-size: 48rpx;
+}
+
+/* 通用字体粗细 */
+.font-normal {
+  font-weight: 400;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+/* 通用文本颜色 */
+.text-primary {
+  color: #1f2937;
+}
+
+.text-secondary {
+  color: #6b7280;
+}
+
+.text-tertiary {
+  color: #9ca3af;
+}
+
+.text-white {
+  color: white;
+}
+
+/* 通用背景色 */
+.bg-primary {
+  background-color: #f9fafb;
+}
+
+.bg-white {
+  background-color: white;
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* 底部安全区域 */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 状态栏高度适配 */
+.status-bar {
+  height: 44px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* 自定义导航栏 */
+.custom-navbar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 48rpx 24rpx;
+}
+
+/* 响应式网格 */
+.grid {
+  display: grid;
+}
+
+.grid-cols-1 {
+  grid-template-columns: 1fr;
+}
+
+.grid-cols-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid-cols-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.gap-4 {
+  gap: 32rpx;
+}
+
+.gap-6 {
+  gap: 48rpx;
+}

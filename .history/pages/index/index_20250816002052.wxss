@@ -1,0 +1,162 @@
+/* 首页样式 */
+.container {
+  padding: 20rpx;
+  background-color: #f6f6f6;
+  min-height: 100vh;
+}
+
+/* 欢迎区域 */
+.welcome-section {
+  margin-bottom: 40rpx;
+  padding: 20rpx 0;
+}
+
+.welcome-title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 10rpx;
+}
+
+.welcome-subtitle {
+  color: #666666;
+  font-size: 28rpx;
+}
+
+/* 进度卡片 */
+.progress-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 24rpx;
+  padding: 40rpx;
+  margin-bottom: 40rpx;
+  color: white;
+  box-shadow: 0 20rpx 40rpx rgba(102, 126, 234, 0.3);
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30rpx;
+}
+
+.progress-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: white;
+}
+
+.progress-circle {
+  position: relative;
+  width: 120rpx;
+  height: 120rpx;
+}
+
+.progress-ring {
+  width: 120rpx;
+  height: 120rpx;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32rpx;
+  font-weight: bold;
+  color: white;
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.progress-stat {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 区块样式 */
+.section {
+  margin-bottom: 40rpx;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 20rpx;
+}
+
+/* 计划列表 */
+.plan-list {
+  background: white;
+  border-radius: 20rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.plan-item {
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.plan-item:last-child {
+  border-bottom: none;
+}
+
+.plan-progress {
+  padding: 0 32rpx 20rpx;
+}
+
+/* 快速操作 */
+.quick-actions {
+  display: flex;
+  gap: 20rpx;
+}
+
+.action-btn {
+  flex: 1;
+  height: 120rpx;
+  border-radius: 20rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+/* 奖励项目 */
+.reward-item {
+  background: white;
+  border-radius: 20rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.reward-time {
+  color: #999999;
+  font-size: 24rpx;
+}
+
+/* TDesign组件样式覆盖 */
+.t-cell {
+  padding: 32rpx !important;
+}
+
+.t-cell__title {
+  font-size: 32rpx !important;
+  font-weight: 500 !important;
+}
+
+.t-cell__description {
+  font-size: 28rpx !important;
+  color: #666666 !important;
+}
+
+.t-tag {
+  border-radius: 20rpx !important;
+}
+
+.t-progress {
+  border-radius: 10rpx !important;
+}

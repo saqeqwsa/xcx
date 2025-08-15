@@ -1,0 +1,85 @@
+<!-- 设置页面 -->
+<view class="container">
+  <!-- 设置分组 -->
+  <view class="section">
+    <text class="section-title">应用设置</text>
+    <view class="settings-list">
+      <view class="setting-item" wx:for="{{appSettings}}" wx:key="id" bind:click="onSettingClick" data-setting="{{item}}">
+        <view class="setting-icon" style="background: {{item.color}}">
+          <t-icon name="{{item.icon}}" size="32" color="#ffffff" />
+        </view>
+        <view class="setting-content">
+          <text class="setting-title">{{item.title}}</text>
+          <text class="setting-desc">{{item.description}}</text>
+        </view>
+        <view class="setting-control">
+          <t-switch wx:if="{{item.type === 'switch'}}" value="{{item.value}}" bind:change="onSwitchChange" data-id="{{item.id}}" />
+          <t-icon wx:else name="chevron-right" size="32" color="#cccccc" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 通知设置 -->
+  <view class="section">
+    <text class="section-title">通知设置</text>
+    <view class="settings-list">
+      <view class="setting-item" wx:for="{{notificationSettings}}" wx:key="id" bind:click="onSettingClick" data-setting="{{item}}">
+        <view class="setting-icon" style="background: {{item.color}}">
+          <t-icon name="{{item.icon}}" size="32" color="#ffffff" />
+        </view>
+        <view class="setting-content">
+          <text class="setting-title">{{item.title}}</text>
+          <text class="setting-desc">{{item.description}}</text>
+        </view>
+        <view class="setting-control">
+          <t-switch value="{{item.value}}" bind:change="onSwitchChange" data-id="{{item.id}}" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 隐私设置 -->
+  <view class="section">
+    <text class="section-title">隐私设置</text>
+    <view class="settings-list">
+      <view class="setting-item" wx:for="{{privacySettings}}" wx:key="id" bind:click="onSettingClick" data-setting="{{item}}">
+        <view class="setting-icon" style="background: {{item.color}}">
+          <t-icon name="{{item.icon}}" size="32" color="#ffffff" />
+        </view>
+        <view class="setting-content">
+          <text class="setting-title">{{item.title}}</text>
+          <text class="setting-desc">{{item.description}}</text>
+        </view>
+        <view class="setting-control">
+          <t-switch value="{{item.value}}" bind:change="onSwitchChange" data-id="{{item.id}}" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 其他选项 -->
+  <view class="section">
+    <text class="section-title">其他</text>
+    <view class="settings-list">
+      <view class="setting-item" wx:for="{{otherSettings}}" wx:key="id" bind:click="onSettingClick" data-setting="{{item}}">
+        <view class="setting-icon" style="background: {{item.color}}">
+          <t-icon name="{{item.icon}}" size="32" color="#ffffff" />
+        </view>
+        <view class="setting-content">
+          <text class="setting-title">{{item.title}}</text>
+          <text class="setting-desc">{{item.description}}</text>
+        </view>
+        <view class="setting-control">
+          <t-icon name="chevron-right" size="32" color="#cccccc" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 版本信息 -->
+  <view class="version-info">
+    <text class="version-text">版本号：{{appVersion}}</text>
+    <text class="version-text">© 2024 坚持计划</text>
+  </view>
+</view>

@@ -1,0 +1,199 @@
+/* 首页样式 */
+.container {
+  padding: 0;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+/* 欢迎区域 */
+.welcome-section {
+  margin: 0 24rpx 48rpx;
+  padding: 32rpx 0;
+}
+
+.welcome-title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 16rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.welcome-subtitle {
+  color: #6b7280;
+  font-size: 28rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 进度卡片 */
+.progress-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 48rpx;
+  padding: 48rpx;
+  margin: 0 24rpx 48rpx;
+  color: white;
+  box-shadow: 0 20rpx 40rpx rgba(102, 126, 234, 0.3);
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32rpx;
+}
+
+.progress-title {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.progress-circle {
+  position: relative;
+  width: 128rpx;
+  height: 128rpx;
+}
+
+.progress-ring {
+  width: 128rpx;
+  height: 128rpx;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 36rpx;
+  font-weight: bold;
+  color: white;
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.progress-stat {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* 区块样式 */
+.section {
+  margin: 0 24rpx 48rpx;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 32rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 计划列表 */
+.plan-list {
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+}
+
+.plan-item {
+  background: white;
+  border-radius: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.plan-item:last-child {
+  margin-bottom: 0;
+}
+
+.plan-item:active {
+  transform: translateY(-4rpx);
+  box-shadow: 0 16rpx 50rpx rgba(0, 0, 0, 0.1);
+}
+
+.plan-progress {
+  padding: 0 32rpx 32rpx;
+}
+
+/* 快速操作 */
+.quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24rpx;
+}
+
+.action-btn {
+  background: white !important;
+  border: 2rpx solid #f3f4f6 !important;
+  border-radius: 32rpx !important;
+  height: 160rpx !important;
+  font-size: 28rpx !important;
+  font-weight: 500 !important;
+  color: #374151 !important;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.2s ease !important;
+}
+
+.action-btn:active {
+  transform: translateY(-2rpx);
+  box-shadow: 0 8rpx 25rpx rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 奖励项目 */
+.reward-item {
+  background: white;
+  border-radius: 32rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+}
+
+.reward-time {
+  color: #9ca3af;
+  font-size: 24rpx;
+}
+
+/* TDesign组件样式覆盖 */
+.t-cell {
+  padding: 32rpx !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.t-cell__title {
+  font-size: 32rpx !important;
+  font-weight: 500 !important;
+  color: #1f2937 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.t-cell__description {
+  font-size: 28rpx !important;
+  color: #6b7280 !important;
+}
+
+.t-tag {
+  border-radius: 40rpx !important;
+  font-size: 24rpx !important;
+  padding: 8rpx 16rpx !important;
+}
+
+.t-progress {
+  border-radius: 20rpx !important;
+}
+
+/* 底部间距，避免被tabBar遮挡 */
+.container {
+  padding-bottom: 160rpx;
+}

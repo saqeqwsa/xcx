@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        .status-bar {
+            height: 44px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .profile-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .achievement-card {
+            transition: all 0.3s ease;
+        }
+        .achievement-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .menu-item {
+            transition: all 0.2s ease;
+        }
+        .menu-item:hover {
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- iOS状态栏 -->
+    <div class="status-bar flex items-center justify-between px-6 text-white text-sm">
+        <div class="flex items-center space-x-1">
+            <span>9:41</span>
+        </div>
+        <div class="flex items-center space-x-1">
+            <i class="fas fa-signal text-xs"></i>
+            <i class="fas fa-wifi text-xs"></i>
+            <div class="w-6 h-3 border border-white rounded-sm">
+                <div class="w-4 h-1.5 bg-white rounded-sm m-0.5"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 个人资料头部 -->
+    <div class="profile-header text-white px-6 py-6">
+        <div class="flex items-center justify-between mb-6">
+            <h1 class="text-2xl font-bold">个人中心</h1>
+            <button class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                <i class="fas fa-cog text-white"></i>
+            </button>
+        </div>
+        
+        <div class="flex items-center space-x-4 mb-6">
+            <div class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                <i class="fas fa-user text-white text-3xl"></i>
+            </div>
+            <div class="flex-1">
+                <h2 class="text-xl font-bold mb-1">小明</h2>
+                <p class="text-blue-100 text-sm mb-2">坚持计划达人</p>
+                <div class="flex items-center space-x-4 text-sm">
+                    <span><i class="fas fa-star mr-1"></i>Lv.8</span>
+                    <span><i class="fas fa-fire mr-1"></i>连续30天</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-3 gap-4 text-center">
+            <div>
+                <div class="text-2xl font-bold">12</div>
+                <div class="text-sm text-blue-100">完成计划</div>
+            </div>
+            <div>
+                <div class="text-2xl font-bold">156</div>
+                <div class="text-sm text-blue-100">完成任务</div>
+            </div>
+            <div>
+                <div class="text-2xl font-bold">¥580</div>
+                <div class="text-sm text-blue-100">累计收益</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主内容区域 -->
+    <div class="px-6 py-6">
+        <!-- 成就徽章 -->
+        <div class="mb-6">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4">成就徽章</h3>
+            <div class="grid grid-cols-4 gap-3">
+                <div class="achievement-card bg-white rounded-2xl p-4 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-trophy text-yellow-500 text-xl"></i>
+                    </div>
+                    <span class="text-xs font-medium text-gray-700">7天坚持</span>
+                </div>
+                
+                <div class="achievement-card bg-white rounded-2xl p-4 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-fire text-green-500 text-xl"></i>
+                    </div>
+                    <span class="text-xs font-medium text-gray-700">30天坚持</span>
+                </div>
+                
+                <div class="achievement-card bg-white rounded-2xl p-4 shadow-sm border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-dumbbell text-blue-500 text-xl"></i>
+                    </div>
+                    <span class="text-xs font-medium text-gray-700">健身达人</span>
+                </div>
+                
+                <div class="achievement-card bg-white rounded-2xl p-4 shadow-sm border border-gray-100 text-center opacity-50">
+                    <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                        <i class="fas fa-crown text-purple-500 text-xl"></i>
+                    </div>
+                    <span class="text-xs font-medium text-gray-700">90天坚持</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 数据统计 -->
+        <div class="mb-6">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4">数据统计</h3>
+            <div class="space-y-3">
+                <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-700">本月完成计划</span>
+                        <span class="text-lg font-bold text-blue-500">3个</span>
+                    </div>
+                    <div class="bg-gray-200 rounded-full h-2">
+                        <div class="bg-blue-500 h-2 rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-700">连续坚持天数</span>
+                        <span class="text-lg font-bold text-green-500">30天</span>
+                    </div>
+                    <div class="bg-gray-200 rounded-full h-2">
+                        <div class="bg-green-500 h-2 rounded-full" style="width: 100%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-gray-700">任务完成率</span>
+                        <span class="text-lg font-bold text-purple-500">92%</span>
+                    </div>
+                    <div class="bg-gray-200 rounded-full h-2">
+                        <div class="bg-purple-500 h-2 rounded-full" style="width: 92%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 功能菜单 -->
+        <div class="mb-6">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4">功能菜单</h3>
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                <div class="menu-item flex items-center justify-between p-4 border-b border-gray-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-chart-line text-blue-500"></i>
+                        </div>
+                        <span class="font-medium text-gray-800">数据分析</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-gray-400"></i>
+                </div>
+                
+                <div class="menu-item flex items-center justify-between p-4 border-b border-gray-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-share-alt text-green-500"></i>
+                        </div>
+                        <span class="font-medium text-gray-800">分享成就</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-gray-400"></i>
+                </div>
+                
+                <div class="menu-item flex items-center justify-between p-4 border-b border-gray-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-users text-purple-500"></i>
+                        </div>
+                        <span class="font-medium text-gray-800">邀请好友</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-gray-400"></i>
+                </div>
+                
+                <div class="menu-item flex items-center justify-between p-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-question-circle text-orange-500"></i>
+                        </div>
+                        <span class="font-medium text-gray-800">帮助中心</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-gray-400"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- 最近活动 -->
+        <div class="mb-20">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4">最近活动</h3>
+            <div class="space-y-3">
+                <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-check text-green-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-medium text-gray-800">完成健身计划第30天</h4>
+                            <p class="text-sm text-gray-600">获得"30天坚持"成就徽章</p>
+                        </div>
+                        <span class="text-xs text-gray-500">2小时前</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-gift text-blue-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-medium text-gray-800">领取数据标注任务</h4>
+                            <p class="text-sm text-gray-600">预计收益：¥50-80</p>
+                        </div>
+                        <span class="text-xs text-gray-500">1天前</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-4 shadow-sm border border-gray-100">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-yellow-100 rounded-full flex items-center justify-center">
+                            <i class="fas fa-star text-yellow-500"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-medium text-gray-800">升级到Lv.8</h4>
+                            <p class="text-sm text-gray-600">解锁更多高级功能</p>
+                        </div>
+                        <span class="text-xs text-gray-500">3天前</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-6 py-3">
+        <div class="flex items-center justify-around">
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-home text-gray-400 text-xl"></i>
+                <span class="text-xs text-gray-400">首页</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-calendar text-gray-400 text-xl"></i>
+                <span class="text-xs text-gray-400">计划</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-trophy text-gray-400 text-xl"></i>
+                <span class="text-xs text-gray-400">奖励</span>
+            </div>
+            <div class="flex flex-col items-center space-y-1">
+                <i class="fas fa-user text-blue-500 text-xl"></i>
+                <span class="text-xs text-blue-500 font-medium">我的</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

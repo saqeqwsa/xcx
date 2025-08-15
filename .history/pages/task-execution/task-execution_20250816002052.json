@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "t-progress": "tdesign-miniprogram/progress/progress",
+    "t-button": "tdesign-miniprogram/button/button",
+    "t-icon": "tdesign-miniprogram/icon/icon"
+  },
+  "navigationBarTitleText": "任务执行",
+  "navigationStyle": "custom",
+  "backgroundColor": "#f6f6f6"
+}

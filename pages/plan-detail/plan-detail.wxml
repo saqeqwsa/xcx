@@ -1,0 +1,141 @@
+<!-- 计划详情页 -->
+<view class="container">
+  <!-- 计划头部信息 -->
+  <view class="plan-header">
+    <view class="header-content">
+      <view class="header-top">
+        <t-button 
+          theme="light" 
+          variant="text" 
+          icon="arrow-left" 
+          size="large"
+          bind:click="onBack"
+          class="back-btn"
+        />
+        <t-button 
+          theme="light" 
+          variant="text" 
+          icon="more" 
+          size="large"
+          bind:click="onMore"
+          class="more-btn"
+        />
+      </view>
+      
+      <view class="plan-info">
+        <text class="plan-title">{{planDetail.name}}</text>
+        <text class="plan-desc">{{planDetail.description}}</text>
+      </view>
+      
+      <view class="plan-stats">
+        <view class="stat-item">
+          <text class="stat-number">{{planDetail.currentDay}}</text>
+          <text class="stat-label">已坚持天数</text>
+        </view>
+        <view class="progress-circle">
+          <t-progress 
+            percentage="{{planDetail.progress}}" 
+            stroke-width="12"
+            color="#ffffff"
+            track-color="rgba(255,255,255,0.3)"
+            class="progress-ring"
+          />
+          <view class="progress-text">{{planDetail.progress}}%</view>
+        </view>
+        <view class="stat-item">
+          <text class="stat-number">{{planDetail.remainingDays}}</text>
+          <text class="stat-label">剩余天数</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 主内容区域 -->
+  <view class="content">
+    <!-- 今日任务 -->
+    <view class="section">
+      <text class="section-title">今日任务</text>
+      <view class="task-list">
+        <view class="task-item" wx:for="{{todayTasks}}" wx:key="id">
+          <t-cell 
+            title="{{item.title}}" 
+            description="{{item.time}}"
+            hover
+            bind:click="onTaskClick"
+            data-task="{{item}}"
+          >
+            <view slot="left-icon">
+              <t-icon 
+                name="{{item.icon}}" 
+                size="40" 
+                color="{{item.status === '已完成' ? '#00a870' : item.status === '进行中' ? '#0052d9' : '#999999'}}"
+                class="task-icon"
+              />
+            </view>
+            <view slot="right-icon">
+              <t-tag 
+                theme="{{item.status === '已完成' ? 'success' : item.status === '进行中' ? 'primary' : 'default'}}" 
+                variant="light"
+                size="small"
+              >
+                {{item.status}}
+              </t-tag>
+            </view>
+          </t-cell>
+          <view class="task-details">
+            <text class="task-detail">{{item.detail1}}</text>
+            <text class="task-detail">{{item.detail2}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 计划统计 -->
+    <view class="section">
+      <text class="section-title">计划统计</text>
+      <view class="stats-grid">
+        <view class="stat-card" wx:for="{{planStats}}" wx:key="label">
+          <text class="stat-value" style="color: {{item.color}}">{{item.value}}</text>
+          <text class="stat-label">{{item.label}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 完成奖励 -->
+    <view class="section">
+      <text class="section-title">完成奖励</text>
+      <view class="reward-card">
+        <view class="reward-content">
+          <view class="reward-info">
+            <text class="reward-title">{{planDetail.reward.title}}</text>
+            <text class="reward-desc">{{planDetail.reward.description}}</text>
+          </view>
+          <view class="reward-icon">
+            <t-icon name="gift" size="48" color="#ffffff" />
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="bottom-actions">
+    <t-button 
+      theme="light" 
+      variant="outline" 
+      size="large"
+      bind:click="onEditPlan"
+      class="action-btn"
+    >
+      编辑计划
+    </t-button>
+    <t-button 
+      theme="primary" 
+      size="large"
+      bind:click="onStartTask"
+      class="action-btn"
+    >
+      开始任务
+    </t-button>
+  </view>
+</view>

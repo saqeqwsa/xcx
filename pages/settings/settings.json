@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "t-icon": "tdesign-miniprogram/icon/icon",
+    "t-switch": "tdesign-miniprogram/switch/switch"
+  },
+  "navigationBarTitleText": "设置",
+  "backgroundColor": "#f6f6f6"
+}

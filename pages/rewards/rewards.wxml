@@ -1,0 +1,82 @@
+<!-- 奖励中心 -->
+<view class="container">
+  <!-- 头部统计 -->
+  <view class="header-stats">
+    <view class="stat-card">
+      <text class="stat-number">{{totalRewards}}</text>
+      <text class="stat-label">累计奖励</text>
+    </view>
+    <view class="stat-card">
+      <text class="stat-number">{{thisMonthRewards}}</text>
+      <text class="stat-label">本月获得</text>
+    </view>
+    <view class="stat-card">
+      <text class="stat-number">{{availableRewards}}</text>
+      <text class="stat-label">可领取</text>
+    </view>
+  </view>
+
+  <!-- 奖励分类 -->
+  <view class="section">
+    <text class="section-title">奖励分类</text>
+    <view class="category-grid">
+      <view class="category-item" wx:for="{{rewardCategories}}" wx:key="id" bind:click="onCategoryClick" data-category="{{item}}">
+        <view class="category-icon" style="background: {{item.color}}">
+          <t-icon name="{{item.icon}}" size="48" color="#ffffff" />
+        </view>
+        <text class="category-name">{{item.name}}</text>
+        <text class="category-count">{{item.count}}个</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 最近奖励 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">最近奖励</text>
+      <t-button theme="light" variant="text" size="small" bind:click="onViewAll">查看全部</t-button>
+    </view>
+    <view class="reward-list">
+      <view class="reward-item" wx:for="{{recentRewards}}" wx:key="id" bind:click="onRewardClick" data-reward="{{item}}">
+        <view class="reward-icon" style="background: {{item.color}}">
+          <t-icon name="{{item.icon}}" size="32" color="#ffffff" />
+        </view>
+        <view class="reward-content">
+          <text class="reward-title">{{item.title}}</text>
+          <text class="reward-desc">{{item.description}}</text>
+          <text class="reward-time">{{item.time}}</text>
+        </view>
+        <view class="reward-status">
+          <t-tag 
+            theme="{{item.status === '已领取' ? 'success' : 'primary'}}" 
+            variant="light"
+            size="small"
+          >
+            {{item.status}}
+          </t-tag>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 推荐奖励 -->
+  <view class="section">
+    <text class="section-title">推荐奖励</text>
+    <view class="recommended-rewards">
+      <view class="recommended-item" wx:for="{{recommendedRewards}}" wx:key="id" bind:click="onRecommendedClick" data-reward="{{item}}">
+        <view class="recommended-card" style="background: {{item.gradient}}">
+          <view class="recommended-content">
+            <text class="recommended-title">{{item.title}}</text>
+            <text class="recommended-desc">{{item.description}}</text>
+            <view class="recommended-requirements">
+              <text class="requirement-text">{{item.requirement}}</text>
+            </view>
+          </view>
+          <view class="recommended-icon">
+            <t-icon name="{{item.icon}}" size="64" color="#ffffff" />
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

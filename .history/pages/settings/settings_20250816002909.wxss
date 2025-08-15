@@ -1,0 +1,100 @@
+/* 设置页面样式 */
+.container {
+  padding: 0;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+/* 区块样式 */
+.section {
+  margin: 0 24rpx 48rpx;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 32rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 设置列表 */
+.settings-list {
+  background: white;
+  border-radius: 32rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+}
+
+.setting-item {
+  display: flex;
+  align-items: center;
+  padding: 32rpx;
+  border-bottom: 2rpx solid #f3f4f6;
+  transition: all 0.2s ease;
+}
+
+.setting-item:last-child {
+  border-bottom: none;
+}
+
+.setting-item:active {
+  background: #f9fafb;
+}
+
+.setting-icon {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 24rpx;
+}
+
+.setting-content {
+  flex: 1;
+}
+
+.setting-title {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 4rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.setting-desc {
+  font-size: 28rpx;
+  color: #6b7280;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.setting-control {
+  margin-left: 24rpx;
+}
+
+/* 版本信息 */
+.version-info {
+  text-align: center;
+  padding: 48rpx 24rpx;
+  margin-top: 48rpx;
+}
+
+.version-text {
+  font-size: 28rpx;
+  color: #9ca3af;
+  margin-bottom: 16rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* TDesign组件样式覆盖 */
+.t-switch {
+  border-radius: 32rpx !important;
+}
+
+/* 底部间距，避免被tabBar遮挡 */
+.container {
+  padding-bottom: 160rpx;
+}

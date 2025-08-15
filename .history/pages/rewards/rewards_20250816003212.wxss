@@ -1,0 +1,246 @@
+/* 奖励中心样式 */
+.container {
+  padding: 0;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+/* 头部统计 */
+.header-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24rpx;
+  padding: 48rpx 24rpx;
+  background: white;
+  margin-bottom: 32rpx;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 32rpx 16rpx;
+  background: white;
+  border-radius: 32rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+}
+
+.stat-number {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #667eea;
+  display: block;
+  margin-bottom: 8rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.stat-label {
+  font-size: 28rpx;
+  color: #6b7280;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 区块样式 */
+.section {
+  margin: 0 24rpx 48rpx;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 32rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32rpx;
+}
+
+/* 奖励分类 */
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24rpx;
+}
+
+.category-item {
+  background: white;
+  border-radius: 32rpx;
+  padding: 32rpx 24rpx;
+  text-align: center;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+  transition: all 0.2s ease;
+}
+
+.category-item:active {
+  transform: translateY(-4rpx);
+  box-shadow: 0 16rpx 50rpx rgba(0, 0, 0, 0.1);
+}
+
+.category-icon {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16rpx;
+}
+
+.category-name {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 8rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.category-count {
+  font-size: 24rpx;
+  color: #6b7280;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* 最近奖励 */
+.reward-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.reward-item {
+  background: white;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 2rpx solid #f3f4f6;
+  transition: all 0.2s ease;
+}
+
+.reward-item:active {
+  transform: translateY(-2rpx);
+  box-shadow: 0 8rpx 25rpx rgba(0, 0, 0, 0.1);
+}
+
+.reward-icon {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reward-content {
+  flex: 1;
+  margin-left: 24rpx;
+}
+
+.reward-title {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 8rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.reward-desc {
+  font-size: 28rpx;
+  color: #6b7280;
+  margin-bottom: 8rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.reward-time {
+  font-size: 24rpx;
+  color: #9ca3af;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.reward-status {
+  margin-left: 24rpx;
+}
+
+/* 推荐奖励 */
+.recommended-rewards {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.recommended-item {
+  transition: all 0.2s ease;
+}
+
+.recommended-item:active {
+  transform: translateY(-4rpx);
+}
+
+.recommended-card {
+  border-radius: 32rpx;
+  padding: 32rpx;
+  color: white;
+  box-shadow: 0 8rpx 25rpx rgba(0, 0, 0, 0.1);
+}
+
+.recommended-content {
+  flex: 1;
+}
+
+.recommended-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 8rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.recommended-desc {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 16rpx;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.recommended-requirements {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 24rpx;
+  padding: 16rpx 24rpx;
+}
+
+.requirement-text {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.recommended-icon {
+  width: 128rpx;
+  height: 128rpx;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TDesign组件样式覆盖 */
+.t-button {
+  border-radius: 32rpx !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.t-tag {
+  border-radius: 40rpx !important;
+  font-size: 24rpx !important;
+  padding: 8rpx 16rpx !important;
+}
+
+/* 底部间距，避免被tabBar遮挡 */
+.container {
+  padding-bottom: 160rpx;
+}
